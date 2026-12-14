@@ -337,6 +337,10 @@ a:hover { text-decoration: underline; }
   border-radius: var(--radius);
 }
 
+/* A lone portrait image (e.g. a certificate) would fill the column and run
+   very tall; cap it at a readable width. */
+.news-figures.portrait { max-width: 360px; }
+
 /* Home page: headline-only list, no links — "All news" carries the click */
 .news-titles span { font-weight: 600; color: var(--navy); }
 

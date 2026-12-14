@@ -1,2 +1,12 @@
 .claude/
-source/
+
+# Original, full-size source files are tracked so the site can be maintained
+# from the repository alone. The exceptions below must stay out: this repo is
+# public and GitHub Pages serves every tracked file at a public URL.
+
+# Research notes: list titles of unpublished submissions that may still be
+# under double-blind review. publications.html is the real source.
+source/publications/
+
+# Commendation certificate: deliberately taken off the site.
+source/image/news/Commendation2026_img.jpg

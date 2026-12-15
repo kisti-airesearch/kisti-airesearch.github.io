@@ -110,6 +110,7 @@
                 <li><a href="https://huggingface.co/KISTI-KONI/KONI-4B-base-20250819" target="_blank" rel="noopener">KONI-4B-base</a></li>
                 <li><a href="https://huggingface.co/KISTI-KONI/KONI-Llama3.1-70B-Instruct-20241115" target="_blank" rel="noopener">KONI-Llama3.1-70B-Instruct</a></li>
                 <li><a href="https://huggingface.co/KISTI-KONI/KONI-Llama3.1-8B-Instruct-20241024" target="_blank" rel="noopener">KONI-Llama3.1-8B-Instruct</a></li>
+                <li><a href="https://huggingface.co/KISTI-KONI/KONI-V-8B" target="_blank" rel="noopener">KONI-V-8B</a>&nbsp;— vision-language model</li>
                 <li>
                   <a href="https://huggingface.co/collections/KISTI-KONI/koni-r" target="_blank" rel="noopener">KONI-R</a>&nbsp;— reasoning-specialized models:
                   <ul>
@@ -119,6 +120,22 @@
                 </li>
               </ul>
             </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="research-block" id="koni-v">
+        <div>
+          <h3>KONI-V</h3>
+          <p>
+            The vision-language model of the KONI family. KONI-V reads scientific and technical
+            documents in Korean and English as they appear on the page, working with tables,
+            charts, equations, and figures as well as text.
+          </p>
+          <ul>
+            <li>8.5B parameters, built on InternVL3.5-8B and adapted with about one million multimodal training samples</li>
+            <li>Multi-stage training: supervised fine-tuning with model merging, preference optimization (DPO), and self-play reinforcement learning (GRPO)</li>
+            <li>Open weights on <a href="https://huggingface.co/KISTI-KONI/KONI-V-8B" target="_blank" rel="noopener">Hugging Face</a> for non-commercial use (CC BY-NC 4.0)</li>
           </ul>
         </div>
       </div>

@@ -424,6 +424,7 @@ a:hover { text-decoration: underline; }
 }
 .pub-authors { font-size: 14.5px; color: var(--text-muted); margin-top: 4px; }
 .pub-venue { font-size: 14px; color: var(--blue); font-style: italic; margin-top: 2px; }
+.pub-venue sup { margin-inline-start: 0.08em; }
 .pub-links { margin-top: 8px; font-size: 13.5px; }
 .pub-links a {
   display: inline-block;
